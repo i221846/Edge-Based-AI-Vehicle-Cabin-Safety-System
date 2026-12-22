@@ -1,0 +1,6 @@
+{
+  "name": "cabin_core",
+  "version": "1.0.0",
+  "description": "Hardware-independent logic of the Edge-AI Cabin Safety Monitor (rules, AI, arbitration, state machine). Pure C++, tested on a PC.",
+  "build": { "srcDir": "src" }
+}

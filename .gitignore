@@ -1,0 +1,16 @@
+.pio/
+__pycache__/
+*.pyc
+.vscode/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Private Wi-Fi credentials
+include/secrets.h
+
+# Operating system files
+.DS_Store
+Thumbs.db
